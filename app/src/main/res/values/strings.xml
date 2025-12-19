@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="title_activity_clicker">activity_clicker</string>
+    <string name="title_activity_setup">SetupActivity</string>
+</resources>
